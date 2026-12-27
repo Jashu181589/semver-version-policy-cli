@@ -1,0 +1,26 @@
+{
+  "name": "semver-version-policy-cli",
+  "version": "1.0.0",
+  "description": "Lightweight CLI utility that analyzes package versions and compatibility policies using semver",
+  "main": "src/cli.js",
+  "bin": {
+    "semver-policy": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "semver",
+    "cli",
+    "versioning",
+    "compatibility"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "semver": "7.3.8"
+  }
+}

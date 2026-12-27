@@ -1,0 +1,26 @@
+[
+  {
+    "packageName": "express",
+    "currentVersion": "4.18.1",
+    "candidateVersion": "4.18.2",
+    "requiredRange": "^4.18.0",
+    "minimumSupportedVersion": "4.17.0",
+    "maximumSupportedVersion": "4.21.2"
+  },
+  {
+    "packageName": "axios",
+    "currentVersion": "1.4.0",
+    "candidateVersion": "1.6.0",
+    "requiredRange": "^1.0.0",
+    "minimumSupportedVersion": "1.2.0",
+    "maximumSupportedVersion": "1.9.9"
+  },
+  {
+    "packageName": "chalk",
+    "currentVersion": "4.1.2",
+    "candidateVersion": "5.0.0",
+    "requiredRange": "^4.0.0",
+    "minimumSupportedVersion": "4.0.0",
+    "maximumSupportedVersion": "4.9.9"
+  }
+]
